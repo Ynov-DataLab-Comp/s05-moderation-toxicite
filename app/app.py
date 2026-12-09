@@ -1,7 +1,7 @@
 import gradio as gr
 from transformers import pipeline
 
-MODEL_ID = "datalab-comp-ynov/s05-moderation-toxicite-groupeA"  # à adapter
+MODEL_ID = "ynov/datalab-s05-moderation-toxicite-groupeA"  # à adapter
 clf = pipeline("text-classification", model=MODEL_ID, top_k=None, truncation=True)
 
 def scores(texte):
